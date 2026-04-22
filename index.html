@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Dashboard - Siska Melania</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <header class="card main-header">
+            <button id="theme-toggle-btn" class="btn-theme-toggle">🌙</button>
+            <h1 id="clock">00:00:00</h1>
+            <p id="date-display"></p>
+            <h2 id="greeting">Halo!</h2>
+            <div class="name-form" id="name-form">
+                <input type="text" id="name-input" placeholder="Masukkan nama Anda...">
+                <button id="save-name-btn" class="btn-save-name">Simpan</button>
+            </div>
+            <button id="change-name-btn" class="btn-change-name" style="display: none;">Ubah Nama</button>
+        </header>
+
+        <div class="grid-container">
+            <section class="card timer-section">
+                <h3>Focus Timer</h3>
+                <div id="timer-display">25:00</div>
+                <div class="timer-controls">
+                    <button id="start-btn">Start</button>
+                    <button id="stop-btn">Stop</button>
+                    <button id="reset-btn">Reset</button>
+                </div>
+            </section>
+
+            <section class="card tasks-section">
+                <h3>Tasks</h3>
+                <div class="name-form">
+                    <input type="text" id="task-input" placeholder="Add a new task...">
+                    <button id="add-task-btn" class="btn-save-name">Add</button>
+                </div>
+                <ul id="task-list"></ul>
+            </section>
+
+            <section class="card links-section">
+                <h3>Quick Links</h3>
+                <div class="name-form">
+                    <input type="text" id="link-name" placeholder="Link name">
+                    <input type="url" id="link-url" placeholder="URL">
+                    <button id="add-link-btn" class="btn-save-name">Add Link</button>
+                </div>
+                <div id="links-display"></div>
+            </section>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
