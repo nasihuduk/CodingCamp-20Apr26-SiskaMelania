@@ -18,8 +18,22 @@ function updateDate() {
 
 function updateGreeting() {
   const userName = localStorage.getItem('userName') || '';
-  let greeting = 'Halo';
+  const hour = new Date().getHours();
+  let timeGreeting;
   
+  // Update time-based greeting
+  if (hour >= 5 && hour < 12) {
+    timeGreeting = 'Good Morning';
+  } else if (hour >= 12 && hour < 18) {
+    timeGreeting = 'Good Afternoon';
+  } else {
+    timeGreeting = 'Good Night';
+  }
+  
+  document.getElementById('time-greeting').textContent = timeGreeting;
+  
+  // Update personalized greeting
+  let greeting = 'Halo';
   if (userName) {
     greeting += ` ${userName}!`;
   } else {
@@ -45,6 +59,8 @@ function saveUserName() {
     nameForm.style.display = 'none';
     changeNameBtn.style.display = 'inline-block';
   }
+  
+  return false; // Prevent form submission
 }
 
 function loadUserName() {

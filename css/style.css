@@ -401,3 +401,15 @@ body.dark-theme .link-badge {
 body.dark-theme .link-badge:hover {
   background: #7a8bef;
 }
+
+/* Time Greeting */
+#time-greeting {
+  font-size: 1.1rem;
+  color: #999;
+  margin: 0.5rem 0 0.25rem 0;
+  font-weight: 400;
+}
+
+body.dark-theme #time-greeting {
+  color: #a0aec0;
+}
