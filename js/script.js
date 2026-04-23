@@ -32,15 +32,12 @@ function updateGreeting() {
   
   document.getElementById('time-greeting').textContent = timeGreeting;
   
-  // Update personalized greeting
-  let greeting = 'Halo';
+  // Update user name display
   if (userName) {
-    greeting += ` ${userName}!`;
+    document.getElementById('user-name').textContent = userName;
   } else {
-    greeting += '!';
+    document.getElementById('user-name').textContent = '';
   }
-  
-  document.getElementById('greeting').textContent = greeting;
 }
 
 // User Name Management
